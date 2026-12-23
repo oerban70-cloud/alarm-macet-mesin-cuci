@@ -23,7 +23,7 @@ menyentuh PLN, dan tidak memperbaiki penyebab macetnya. Ambang
 arus 1,6 A di kode adalah contoh awal — ukur arus mesinmu saat
 berputar normal, lalu kalibrasi konstanta AMBANG_ARUS_A.
 
-Video YouTube (Short): link menyusul setelah upload
+Video YouTube (Short): https://youtube.com/shorts/vhTCu58i43U
 Channel: Sagalana — https://www.youtube.com/@sagalana8347
 
 ## Skema
