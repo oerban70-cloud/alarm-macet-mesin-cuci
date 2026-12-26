@@ -24,6 +24,7 @@ arus 1,6 A di kode adalah contoh awal — ukur arus mesinmu saat
 berputar normal, lalu kalibrasi konstanta AMBANG_ARUS_A.
 
 Video YouTube (Short): https://youtube.com/shorts/vhTCu58i43U
+Video tutorial lengkap: https://www.youtube.com/watch?v=bhqWJCK62Rs
 Channel: Sagalana — https://www.youtube.com/@sagalana8347
 
 ## Skema
