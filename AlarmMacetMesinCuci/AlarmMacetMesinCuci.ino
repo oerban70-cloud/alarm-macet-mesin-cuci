@@ -19,6 +19,7 @@
  * konstanta AMBANG_ARUS_A dan README).
  *
  * Video YouTube (Short): https://youtube.com/shorts/vhTCu58i43U
+ * Video tutorial lengkap: https://www.youtube.com/watch?v=bhqWJCK62Rs
  * Channel: Sagalana — https://www.youtube.com/@sagalana8347
  *
  * Wiring:
